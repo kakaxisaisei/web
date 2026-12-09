@@ -170,8 +170,7 @@
         // Line up top of screen with the bottom of where the previous content ended
         var target = previousBottomEdge;
         
-        // Can't go further than the very bottom of the page
-        var limit = outerScrollContainer.scrollHeight - outerScrollContainer.clientHeight;
+        var limit = Math.max(0, storyContainer.offsetTop + storyContainer.offsetHeight - outerScrollContainer.clientHeight);
         if( target > limit ) target = limit;
 
         var start = outerScrollContainer.scrollTop;
