@@ -87,27 +87,6 @@ h3.written-in-ink {
     background: black;
 }
 
-.announcement {
-    padding: 1em 1.25em;
-    border-inline-start: 3px solid #b97c2c;
-    background: #fbf5eb;
-    color: #382d21;
-    line-height: 1.75;
-    overflow-wrap: anywhere;
-}
-
-.announcement strong {
-    display: block;
-    margin-bottom: 0.25em;
-    color: inherit;
-}
-
-.dark .announcement {
-    border-color: #cc8f1a;
-    background: #261e15;
-    color: #f5e8d5;
-}
-
 p {
     font-size: 13pt;
     color: #888;
